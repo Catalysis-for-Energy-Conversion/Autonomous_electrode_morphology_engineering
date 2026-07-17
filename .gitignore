@@ -1,0 +1,12 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Generated experimental outputs
+EXPOutput/
+proposals.csv
+candidates_for_nimsos.csv
+
+# OS-generated files
+.DS_Store
+Thumbs.db
