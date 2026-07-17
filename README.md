@@ -1,6 +1,6 @@
 # Autonomous morphology engineering via electrodeposition for high current density water electrolysis
 
-This repository contains the Python scripts used for the autonomous electrodeposition platform described in the accompanying _Digital Discovery_ manuscript. The scripts coordinate machine-learning-guided condition selection, liquid handling, robotic sample transfer, electrochemical synthesis and evaluation, and automated data analysis. They were developed for the authors’ experimental setup; hardware addresses, robot coordinates, and other device-specific settings must be adapted before use with another platform.
+This repository contains the Python scripts used for the autonomous electrodeposition platform described in the accompanying Digital Discovery manuscript. The scripts coordinate machine-learning-guided condition selection, liquid handling, robotic sample transfer, electrochemical synthesis and evaluation, and automated data analysis. They were developed for the authors’ experimental setup; hardware addresses, robot coordinates, and other device-specific settings must be adapted before use with another platform.
 
 ## Workflow
 
@@ -46,6 +46,8 @@ The complete workflow requires a Windows computer connected to the experimental 
 - NIMS-OS/NIMO
 
 Python dependencies include `numpy`, `pandas`, `matplotlib`, `scipy`, `PyYAML`, `pyserial`, `comtypes`, and `nimsos`. The optional `galvanostat` package can be used to read `.mpr` files directly; otherwise, EC-Lab-exported `.mpt` or `.txt` files are read.
+
+The vendor-supplied `pybcapclient` package is not included in this repository and must be installed separately or added to the Python path.
 
 ## Configuration
 

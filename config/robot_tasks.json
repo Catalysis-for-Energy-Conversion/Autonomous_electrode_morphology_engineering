@@ -1,0 +1,1057 @@
+{
+    "pos = robot position x-y-z-rx-ry-rz, chuck = close level, speed, force(N), unchuck = open level, speed, vac = on/off": {}, 
+    
+    "move_to_analysis": {
+        "task0": {
+            "name": "moving",
+            "unchuck": [29, 30],
+            "pos":[223, 47.0, 321.60, 113.68, 86.80, 157.55, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task1": {
+            "name": "lift",
+            "pos":[223, 47.0, 400, 113.68, 86.80, 157.55, 2,5]
+        },
+        "task3": {
+            "name": "move_to_analysis",
+            "pos": [160.45, -41.42, 396.92, 14.35, 88.89, 41.12, 1, 100]
+        },
+        "task4": {
+            "name": "move_to_analysis",
+            "pos": [279.3, -93.4, 400, 61.37, 88.19, 87.57, 1, 100]
+        },
+        "task5": {
+            "name": "place_in_analysis",
+            "pos": [279.3, -93.4, 322, 61.37, 88.19, 87.57, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task6": {
+            "name": "move_to_electrode_tip",
+            "pos": [279.3, -93.4, 368, 61.37, 88.19, 87.57, 2, 100],
+            "chuck": [25, 30, 10]
+        }
+    },
+    
+    "move_to_deposition_cycle1": {
+        "task0": {
+            "unchuck": [29, 30],
+            "name": "start_moving",
+            "pos": [96, 240, 100, 169.58, 89.32, -100.31, 1, 100]
+        },
+        "task1": {
+            "name": "pick_substrate_from_standby",
+            "unchuck": [29, 30],
+            "pos": [96, 275, 100, 169.58, 89.32, -100.31, 2, 100],
+            "chuck": [25, 30, 10]
+        },
+        "task2": {
+            "name": "lift",
+            "pos": [96, 275, 400, 169.58, 89.32, -100.31, 2, 100]
+        },
+        "task3''": {
+            "name": "move_to_dep_cell",
+            "pos":[157.20, 198.77, 415.03, -30.97,80.02, 32.50,1]
+        },
+        "task3'": {
+            "name": "move_to_dep_cell",
+            "pos":[84.7, 132, 392, -26, 79, 40,1]
+        },
+        "task4": {
+            "name": "move_to_dep_cell",
+            "pos":[222.6, 47.8, 392, 29.08, 89.10, 73.77, 2]
+        },
+        "task5": {
+            "name": "place_in_dep",
+            "pos":[222.6, 47.8, 322, 29.08, 89.10, 73.77, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task6": {
+            "name": "move_to_electrode_tip",
+            "pos":[222.6, 47.8, 368, 29.08, 89.10, 73.77, 2],
+            "chuck": [25, 30, 10]
+        }
+    },
+
+    "move_to_return_cycle1": {
+        "task0": {
+            "name": "pick_from_analysis",
+            "unchuck": [29, 30],
+            "pos":[278.8, -92.3, 322, 61.37, 88.19, 87.57, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task0'": {
+            "name": "pick_from_analysis",
+            "pos":[280.2, -91.6, 322, 61.37, 88.19, 87.57, 2,5]
+        },
+        "task1": {
+            "name": "lift",
+            "pos":[278.8, -92.3, 400, 61.37, 88.19, 87.57, 2, 5]
+        },
+        "task2": {
+            "name": "moving",
+            "pos":[39.50, -290.72, 399.96, 59.73, 88.03, 21.77, 1]
+        },
+        "task3": {
+            "name": "moving",
+            "pos": [-86.8, -353, 180, 98.84, 85.32, 9.82, 1]
+        },
+        "task4": {
+            "name": "place",
+            "pos": [-86.8, -353, 99, 98.84, 85.32, 9.82, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task5": {
+            "name": "move to next position 1",
+            "pos": [-86.8, -353, 200, 98.84, 85.32, 9.82, 2]
+        },
+        "task6": {
+            "name": "move to next position 2",
+            "pos": [-26, -189.5, 578.6, -3.23, 31.33, -87.97, 1]
+        },
+        "task7": {
+            "name": "moving",
+            "pos": [22.87, 162.9, 589.5, -3.38, 26.32, 91.95, 1]
+        },
+        "task8": {
+            "name": "moving",
+            "pos": [73, 275, 100, 169.58, 89.32, -100.31, 2]
+        }
+    },
+    
+    "move_to_deposition_cycle2": {
+        "task0": {
+            "unchuck": [29, 30],
+            "name": "start_moving",
+            "pos": [71, 275, 100, 169.58, 89.32, -100.31, 2]
+        },
+        "task1": {
+            "name": "pick_substrate_from_standby",
+            "pos":[71, 275, 100, 169.58, 89.32, -100.31, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task2": {
+            "name": "lift",
+            "pos":[71, 275, 400, 169.58, 89.32, -100.31, 2]
+        },
+        "task3''": {
+            "name": "move_to_dep_cell",
+            "pos":[157.20, 198.77, 415.03, -30.97,80.02, 32.50,1]
+        },
+        "task3'": {
+            "name": "move_to_dep_cell",
+            "pos":[84.7, 132, 392, -26, 79, 40,1]
+        },
+        "task4": {
+            "name": "move_to_dep_cell",
+            "pos":[223, 48, 392, 29.08, 89.10, 73.77, 2]
+        },
+        "task5": {
+            "name": "place_in_dep",
+            "pos":[223, 48, 322, 29.08, 89.10, 73.77, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task6": {
+            "name": "move_to_electrode_tip",
+            "pos":[223, 48, 368, 29.08, 89.10, 73.77, 2],
+            "chuck": [25, 30, 10]
+        }
+    },  
+
+    "move_to_return_cycle2": {
+        "task0": {
+            "name": "pick_from_analysis",
+            "unchuck": [29, 30],
+            "pos":[278.8, -92.3, 322, 61.37, 88.19, 87.57, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task0'": {
+            "name": "pick_from_analysis",
+            "pos":[280.2, -91.6, 322, 61.37, 88.19, 87.57, 2,5]
+        },
+        "task1": {
+            "name": "lift",
+            "pos":[278.8, -92.3, 400, 61.37, 88.19, 87.57, 2, 5]
+        },
+        "task2": {
+            "name": "moving",
+            "pos":[39.50, -290.72, 399.96, 59.73, 88.03, 21.77, 1]
+        },
+        "task3": {
+            "name": "moving",
+            "pos":[-60, -353, 180, 98.84, 85.32, 9.82, 2]
+        },
+        "task4": {
+            "name": "place",
+            "pos": [-60, -353, 99, 98.84, 85.32, 9.82, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task5": {
+            "name": "move to next position 1",
+            "pos":[-60, -353, 200, 98.84, 85.32, 9.82, 2]
+        },
+        "task6": {
+            "name": "move to next position 2",
+            "pos": [-26, -189.5, 578.6, -3.23, 31.33, -87.97, 1]
+        },
+        "task7": {
+            "name": "move to next position 3",
+            "pos": [22.87, 162.9, 589.5, -3.38, 26.32, 91.95, 1]
+        },
+        "task8": {
+            "name": "move to next position 4",
+            "pos":[47, 274.8, 100, 169.58, 89.32, -100.31, 2]
+        }
+    },
+    
+    "move_to_deposition_cycle3": {
+        "task0": {
+            "unchuck": [29, 30],
+            "name": "start_moving",
+            "pos":[45, 275, 100, 169.58, 89.32, -100.31, 2]
+        },
+        "task1": {
+            "name": "pick_substrate_from_standby",
+            "unchuck": [29, 30],
+            "pos":[45, 275, 100, 169.58, 89.32, -100.31, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task2": {
+            "name": "lift",
+            "pos":[45, 274.8, 300, 169.58, 89.32, -100.31, 2]
+        },
+        "task3''": {
+            "name": "move_to_dep_cell",
+            "pos":[157.20, 198.77, 415.03, -30.97,80.02, 32.50,1]
+        },
+        "task3'": {
+            "name": "move_to_dep_cell",
+            "pos":[84.7, 132, 392, -26, 79, 40,1]
+        },
+        "task4": {
+            "name": "move_to_dep_cell",
+            "pos":[223, 48, 392, 29.08, 89.10, 73.77, 2]
+        },
+        "task5": {
+            "name": "place_in_dep",
+            "pos":[223, 48, 322, 29.08, 89.10, 73.77, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task6": {
+            "name": "move_to_electrode_tip",
+            "pos":[223, 48, 368, 29.08, 89.10, 73.77, 2],
+            "chuck": [25, 30, 10]
+        }
+    },
+    "move_to_return_cycle3": {
+        "task0": {
+            "name": "pick_from_analysis",
+            "unchuck": [29, 30],
+            "pos":[278.8, -92.3, 322, 61.37, 88.19, 87.57, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task0'": {
+            "name": "pick_from_analysis",
+            "pos":[280.2, -91.6, 322, 61.37, 88.19, 87.57, 2,5]
+        },
+        "task1": {
+            "name": "lift",
+            "pos":[278.8, -92.3, 400, 61.37, 88.19, 87.57, 2, 5]
+        },
+        "task2": {
+            "name": "moving",
+            "pos":[39.50, -290.72, 399.96, 59.73, 88.03, 21.77, 1]
+        },
+        "task3": {
+            "name": "moving",
+            "pos":[-34.5, -353.5, 180, 98.84, 85.32, 9.82, 2]
+        },
+        "task4": {
+            "name": "place",
+            "pos": [-34.5, -353.5, 99, 98.84, 85.32, 9.82, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task5": {
+            "name": "move to next position 1",
+            "pos":[-34.5, -353.5, 200, 98.84, 85.32, 9.82, 2]
+        },
+        "task6": {
+            "name": "move to next position 2",
+            "pos": [-26, -189.5, 578.6, -3.23, 31.33, -87.97, 1]
+        },
+        "task7": {
+            "name": "move to next position 3",
+            "pos": [22.87, 162.9, 589.5, -3.38, 26.32, 91.95, 1]
+        },
+        "task8": {
+            "name": "move to next position 4",
+            "pos":[21.5, 274.8, 100, 169.58, 89.32, -100.31, 2]
+        }
+    },
+
+    
+    "move_to_deposition_cycle4": {
+        "task0": {
+            "unchuck": [29, 30],
+            "name": "start_moving",
+            "pos":[19.5, 274.4, 100, 169.58, 89.32, -100.31, 2]
+        },
+        "task1": {
+            "name": "pick_substrate_from_standby",
+            "pos":[19.5, 274.4, 100, 169.58, 89.32, -100.31, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task2": {
+            "name": "lift",
+            "pos":[19.5, 274.4, 300, 169.58, 89.32, -100.31, 2]
+        },
+        "task3''": {
+            "name": "move_to_dep_cell",
+            "pos":[157.20, 198.77, 415.03, -30.97,80.02, 32.50,1]
+        },
+        "task3'": {
+            "name": "move_to_dep_cell",
+            "pos":[84.7, 132, 392, -26, 79, 40,1]
+        },
+        "task4": {
+            "name": "move_to_dep_cell",
+            "pos":[222.5, 47.5, 392, 29.08, 89.10, 73.77, 2]
+        },
+        "task5": {
+            "name": "place_in_dep",
+            "pos":[222.5, 47.5, 322, 29.08, 89.10, 73.77, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task6": {
+            "name": "move_to_electrode_tip",
+            "pos":[222.5, 47.5, 368, 29.08, 89.10, 73.77, 2],
+            "chuck": [25, 30, 10]
+        }
+    },   
+
+    "move_to_return_cycle4": {
+        "task0": {
+            "name": "pick_from_analysis",
+            "unchuck": [29, 30],
+            "pos":[278.8, -92.3, 322, 61.37, 88.19, 87.57, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task0'": {
+            "name": "pick_from_analysis",
+            "pos":[280.2, -91.6, 322, 61.37, 88.19, 87.57, 2,5]
+        },
+        "task1": {
+            "name": "lift",
+            "pos":[278.8, -92.3, 400, 61.37, 88.19, 87.57, 2, 5]
+        },
+        "task2": {
+            "name": "moving",
+            "pos":[39.50, -290.72, 399.96, 59.73, 88.03, 21.77, 1]
+        },
+        "task3": {
+            "name": "moving",
+            "pos":[-8.5, -355, 180, 98.84, 85.32, 9.82, 2]
+        },
+        "task4": {
+            "name": "place",
+            "pos": [-8.5, -355, 99, 98.84, 85.32, 9.82, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task5": {
+            "name": "move to next position 1",
+            "pos":[-8.5, -355, 200, 98.84, 85.32, 9.82, 2]
+        },
+        "task6": {
+            "name": "move to next position 2",
+            "pos": [-26, -189.5, 578.6, -3.23, 31.33, -87.97, 1]
+        },
+        "task7": {
+            "name": "move to next position 3",
+            "pos": [22.87, 162.9, 589.5, -3.38, 26.32, 91.95, 1]
+        },
+        "task8": {
+            "name": "move to next position 4",
+            "pos":[-4.5, 274.6, 100, 169.58, 89.32, -100.31, 2]
+        }
+    },
+    
+    "move_to_deposition_cycle5": {
+        "task0": {
+            "unchuck": [29, 30],
+            "name": "start_moving",
+            "pos":[-6.5, 274.6, 100, 169.58, 89.32, -100.31, 2]
+        },
+        "task1": {
+            "name": "pick_substrate_from_standby",
+            "unchuck": [29, 30],
+            "pos":[-6.5, 274.6, 100, 169.58, 89.32, -100.31, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task2": {
+            "name": "lift",
+            "pos":[-6.5, 274.6, 220, 169.58, 89.32, -100.31, 2]
+        },
+        "task3''": {
+            "name": "move_to_dep_cell",
+            "pos":[157.20, 198.77, 415.03, -30.97,80.02, 32.50,1]
+        },
+        "task3'": {
+            "name": "move_to_dep_cell",
+            "pos":[84.7, 132, 392, -26, 79, 40,1]
+        },
+        "task4": {
+            "name": "move_to_dep_cell",
+            "pos":[222.5, 47.5, 392, 29.08, 89.10, 73.77, 2]
+        },
+        "task5": {
+            "name": "place_in_dep",
+            "pos":[222.5, 47.5, 322, 29.08, 89.10, 73.77, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task6": {
+            "name": "move_to_electrode_tip",
+            "pos":[222.5, 47.5, 368, 29.08, 89.10, 73.77, 2],
+            "chuck": [25, 30, 10]
+        }
+    },
+    "move_to_return_cycle5": {
+        "task0": {
+            "name": "pick_from_analysis",
+            "unchuck": [29, 30],
+            "pos":[278.8, -92.3, 322, 61.37, 88.19, 87.57, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task0'": {
+            "name": "pick_from_analysis",
+            "pos":[280.2, -91.6, 322, 61.37, 88.19, 87.57, 2,5]
+        },
+        "task1": {
+            "name": "lift",
+            "pos":[278.8, -92.3, 400, 61.37, 88.19, 87.57, 2, 5]
+        },
+        "task2": {
+            "name": "moving",
+            "pos":[39.50, -290.72, 399.96, 59.73, 88.03, 21.77, 1]
+        },
+        "task3": {
+            "name": "moving",
+            "pos":[16.5, -354, 180, 98.84, 85.32, 9.82, 2]
+        },
+        "task4": {
+            "name": "place",
+            "pos": [16.5, -354, 99, 98.84, 85.32, 9.82, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task5": {
+            "name": "move to next position 1",
+            "pos":[16.5, -354, 200, 98.84, 85.32, 9.82, 2]
+        },
+        "task6": {
+            "name": "move to next position 2",
+            "pos": [-26, -189.5, 578.6, -3.23, 31.33, -87.97, 1]
+        },
+        "task7": {
+            "name": "move to next position 3",
+            "pos": [22.87, 162.9, 589.5, -3.38, 26.32, 91.95, 1]
+        },
+        "task8": {
+            "name": "move to next position 4",
+            "pos":[98, 295, 100, 169.58, 89.32, -100.31, 2]
+        }
+    },
+
+    
+    "move_to_deposition_cycle6": {
+        "task0": {
+            "unchuck": [29, 30],
+            "name": "start_moving",
+            "pos": [96, 295.2, 100, 169.58, 89.32, -100.31, 2]
+        },
+        "task1": {
+            "name": "pick_substrate_from_standby",
+            "pos": [96, 295.2, 100, 169.58, 89.32, -100.31, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task2": {
+            "name": "lift",
+            "pos": [96, 295.2, 200, 169.58, 89.32, -100.31, 2]
+        },
+        "task3''": {
+            "name": "move_to_dep_cell",
+            "pos":[157.20, 198.77, 415.03, -30.97,80.02, 32.50,1]
+        },
+        "task3'": {
+            "name": "move_to_dep_cell",
+            "pos":[84.7, 132, 392, -26, 79, 40,1]
+        },
+        "task4": {
+            "name": "move_to_dep_cell",
+            "pos":[223, 48, 392, 29.08, 89.10, 73.77, 2]
+        },
+        "task5": {
+            "name": "place_in_dep",
+            "pos":[223, 48, 322, 29.08, 89.10, 73.77, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task6": {
+            "name": "move_to_electrode_tip",
+            "pos":[223, 48, 368, 29.08, 89.10, 73.77, 2],
+            "chuck": [25, 30, 10]
+        }
+    },  
+    "move_to_return_cycle6": {
+        "task0": {
+            "name": "pick_from_analysis",
+            "unchuck": [29, 30],
+            "pos":[278.8, -92.3, 322, 61.37, 88.19, 87.57, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task0'": {
+            "name": "pick_from_analysis",
+            "pos":[280.2, -91.6, 322, 61.37, 88.19, 87.57, 2,5]
+        },
+        "task1": {
+            "name": "lift",
+            "pos":[278.8, -92.3, 400, 61.37, 88.19, 87.57, 2, 5]
+        },
+        "task2": {
+            "name": "moving",
+            "pos":[39.50, -290.72, 399.96, 59.73, 88.03, 21.77, 1]
+        },
+        "task3": {
+            "name": "moving",
+            "pos":[-86, -336, 180, 98.84, 85.32, 9.82, 2]
+        },
+        "task4": {
+            "name": "place",
+            "pos": [-86, -336, 99, 98.84, 85.32, 9.82, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task5": {
+            "name": "move to next position 1",
+            "pos": [-86, -336, 200, 98.84, 85.32, 9.82, 2]
+        },
+        "task6": {
+            "name": "move to next position 2",
+            "pos": [-26, -189.5, 578.6, -3.23, 31.33, -87.97, 1]
+        },
+        "task7": {
+            "name": "move to next position 3",
+            "pos": [22.87, 162.9, 589.5, -3.38, 26.32, 91.95, 1]
+        },
+        "task8": {
+            "name": "move to next position 4",
+            "pos":[73, 295, 100, 169.58, 89.32, -100.31, 2]
+        }
+    },
+    
+    "move_to_deposition_cycle7": {
+        "task0": {
+            "unchuck": [29, 30],
+            "name": "start_moving",
+            "pos":[71, 295, 100, 169.58, 89.32, -100.31, 2]
+        },
+        "task1": {
+            "name": "pick_substrate_from_standby",
+            "unchuck": [29, 30],
+            "pos":[71, 295, 100, 169.58, 89.32, -100.31, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task2": {
+            "name": "lift",
+            "pos":[71.0, 295, 200, 169.58, 89.32, -100.31, 2]
+        },
+        "task3''": {
+            "name": "move_to_dep_cell",
+            "pos":[157.20, 198.77, 415.03, -30.97,80.02, 32.50,1]
+        },
+        "task3'": {
+            "name": "move_to_dep_cell",
+            "pos":[84.7, 132, 392, -26, 79, 40,1]
+        },
+        "task4": {
+            "name": "move_to_dep_cell",
+            "pos":[223, 48, 392, 29.08, 89.10, 73.77, 2]
+        },
+        "task5": {
+            "name": "place_in_dep",
+            "pos":[223, 48, 322, 29.08, 89.10, 73.77, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task6": {
+            "name": "move_to_electrode_tip",
+            "pos":[223, 48, 368, 29.08, 89.10, 73.77, 2],
+            "chuck": [25, 30, 10]
+        }
+    },
+    "move_to_return_cycle7": {
+        "task0": {
+            "name": "pick_from_analysis",
+            "unchuck": [29, 30],
+            "pos":[278.8, -92.3, 322, 61.37, 88.19, 87.57, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task0'": {
+            "name": "pick_from_analysis",
+            "pos":[280.2, -91.6, 322, 61.37, 88.19, 87.57, 2,5]
+        },
+        "task1": {
+            "name": "lift",
+            "pos":[278.8, -92.3, 400, 61.37, 88.19, 87.57, 2, 5]
+        },
+        "task2": {
+            "name": "moving",
+            "pos":[39.50, -290.72, 399.96, 59.73, 88.03, 21.77, 1]
+        },
+        "task3": {
+            "name": "moving",
+            "pos":[-61.5, -335, 180, 98.84, 85.32, 9.82, 2]
+        },
+        "task4": {
+            "name": "place",
+            "pos": [-61.5, -335, 99, 98.84, 85.32, 9.82, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task5": {
+            "name": "move to next position 1",
+            "pos":[-61.5, -335, 200, 98.84, 85.32, 9.82, 2]
+        },
+        "task6": {
+            "name": "move to next position 2",
+            "pos": [-26, -189.5, 578.6, -3.23, 31.33, -87.97, 1]
+        },
+        "task7": {
+            "name": "move to next position 3",
+            "pos": [22.87, 162.9, 589.5, -3.38, 26.32, 91.95, 1]
+        },
+        "task8": {
+            "name": "move to next position 4",
+            "pos":[48, 295, 100, 169.58, 89.32, -100.31, 2]
+        }
+    },
+
+    "move_to_deposition_cycle8": {
+        "task0": {
+            "unchuck": [29, 30],
+            "name": "start_moving",
+            "pos":[45, 295, 100, 169.58, 89.32, -100.31, 2]
+        },
+        "task1": {
+            "name": "pick_substrate_from_standby",
+            "pos":[45, 295, 100, 169.58, 89.32, -100.31, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task2": {
+            "name": "lift",
+            "pos":[45, 295, 200, 169.58, 89.32, -100.31, 2]
+        },
+        "task3''": {
+            "name": "move_to_dep_cell",
+            "pos":[157.20, 198.77, 415.03, -30.97,80.02, 32.50,1]
+        },
+        "task3'": {
+            "name": "move_to_dep_cell",
+            "pos":[84.7, 132, 392, -26, 79, 40,1]
+        },
+        "task4": {
+            "name": "move_to_dep_cell",
+            "pos":[223, 48, 392, 29.08, 89.10, 73.77, 2]
+        },
+        "task5": {
+            "name": "place_in_dep",
+            "pos":[223, 48, 322, 29.08, 89.10, 73.77, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task6": {
+            "name": "move_to_electrode_tip",
+            "pos":[223, 48, 368, 29.08, 89.10, 73.77, 2],
+            "chuck": [25, 30, 10]
+        }
+    },   
+    "move_to_return_cycle8": {
+        "task0": {
+            "name": "pick_from_analysis",
+            "unchuck": [29, 30],
+            "pos":[278.8, -92.3, 322, 61.37, 88.19, 87.57, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task0'": {
+            "name": "pick_from_analysis",
+            "pos":[280.2, -91.6, 322, 61.37, 88.19, 87.57, 2,5]
+        },
+        "task1": {
+            "name": "lift",
+            "pos":[278.8, -92.3, 400, 61.37, 88.19, 87.57, 2, 5]
+        },
+        "task2": {
+            "name": "moving",
+            "pos":[39.50, -290.72, 399.96, 59.73, 88.03, 21.77, 1]
+        },
+        "task3": {
+            "name": "moving",
+            "pos":[-35, -335, 180, 98.84, 85.32, 9.82, 2]
+        },
+        "task4": {
+            "name": "place",
+            "pos": [-35, -335, 99, 98.84, 85.32, 9.82, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task5": {
+            "name": "move to next position 1",
+            "pos": [-35, -335, 200, 98.84, 85.32, 9.82, 2]
+        },
+        "task6": {
+            "name": "move to next position 2",
+            "pos": [-26, -189.5, 578.6, -3.23, 31.33, -87.97, 1]
+        },
+        "task7": {
+            "name": "move to next position 3",
+            "pos": [22.87, 162.9, 589.5, -3.38, 26.32, 91.95, 1]
+        },
+        "task8": {
+            "name": "move to next position 4",
+            "pos": [21.5, 295, 100, 169.58, 89.32, -100.31, 2]
+        }
+    },
+
+
+    "move_to_deposition_cycle9": {
+        "task0": {
+            "unchuck": [29, 30],
+            "name": "start_moving",
+            "pos": [19.5, 294.5, 100, 169.58, 89.32, -100.31, 2]
+        },
+        "task1": {
+            "name": "pick_substrate_from_standby",
+            "pos": [19.5, 294.5, 100, 169.58, 89.32, -100.31, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task2": {
+            "name": "lift",
+            "pos": [19.5, 294.5, 200, 169.58, 89.32, -100.31, 2]
+        },
+        "task3''": {
+            "name": "move_to_dep_cell",
+            "pos":[157.20, 198.77, 415.03, -30.97,80.02, 32.50,1]
+        },
+        "task3'": {
+            "name": "move_to_dep_cell",
+            "pos":[84.7, 132, 392, -26, 79, 40,1]
+        },
+        "task4": {
+            "name": "move_to_dep_cell",
+            "pos":[223, 48, 392, 29.08, 89.10, 73.77, 2]
+        },
+        "task5": {
+            "name": "place_in_dep",
+            "pos":[223, 48, 322, 29.08, 89.10, 73.77, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task6": {
+            "name": "move_to_electrode_tip",
+            "pos":[223, 48, 368, 29.08, 89.10, 73.77, 2],
+            "chuck": [25, 30, 10]
+        }
+    },
+    "move_to_return_cycle9": {
+        "task0": {
+            "name": "pick_from_analysis",
+            "unchuck": [29, 30],
+            "pos":[278.8, -92.3, 322, 61.37, 88.19, 87.57, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task0'": {
+            "name": "pick_from_analysis",
+            "pos":[280.2, -91.6, 322, 61.37, 88.19, 87.57, 2,5]
+        },
+        "task1": {
+            "name": "lift",
+            "pos":[278.8, -92.3, 400, 61.37, 88.19, 87.57, 2, 5]
+        },
+        "task2": {
+            "name": "moving",
+            "pos":[39.50, -290.72, 399.96, 59.73, 88.03, 21.77, 1]
+        },
+        "task3": {
+            "name": "moving",
+            "pos":[-10, -335, 180, 98.84, 85.32, 9.82, 2]
+        },
+        "task4": {
+            "name": "place",
+            "pos": [-10, -335, 99, 98.84, 85.32, 9.82, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task5": {
+            "name": "move to next position 1",
+            "pos": [-10, -335, 200, 98.84, 85.32, 9.82, 2]
+        },
+        "task6": {
+            "name": "move to next position 2",
+            "pos": [-26, -189.5, 578.6, -3.23, 31.33, -87.97, 1]
+        },
+        "task7": {
+            "name": "move to next position 3",
+            "pos": [22.87, 162.9, 589.5, -3.38, 26.32, 91.95, 1]
+        },
+        "task8": {
+            "name": "move to next position 4",
+            "pos":[-4, 295, 100, 169.58, 89.32, -100.31, 2]
+        }
+    },
+
+    
+    "move_to_deposition_cycle10": {
+        "task0": {
+            "unchuck": [29, 30],
+            "name": "start_moving",
+            "pos":[-6.5, 295, 100, 169.58, 89.32, -100.31, 2]
+        },
+        "task1": {
+            "name": "pick_substrate_from_standby",
+            "pos":[-6.5, 295, 100, 169.58, 89.32, -100.31, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task2": {
+            "name": "lift",
+            "pos":[-6.5, 295, 200, 169.58, 89.32, -100.31, 2]
+        },
+        "task3''": {
+            "name": "move_to_dep_cell",
+            "pos":[157.20, 198.77, 415.03, -30.97,80.02, 32.50,1]
+        },
+        "task3'": {
+            "name": "move_to_dep_cell",
+            "pos":[84.7, 132, 392, -26, 79, 40,1]
+        },
+        "task4": {
+            "name": "move_to_dep_cell",
+            "pos":[223, 48, 392, 29.08, 89.10, 73.77, 2]
+        },
+        "task5": {
+            "name": "place_in_dep",
+            "pos":[223, 48, 322, 29.08, 89.10, 73.77, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task6": {
+            "name": "move_to_electrode_tip",
+            "pos":[223, 48, 368, 29.08, 89.10, 73.77, 2],
+            "chuck": [25, 30, 10]
+        }
+    },  
+
+    "move_to_return_cycle10": {
+        "task0": {
+            "name": "pick_from_analysis",
+            "unchuck": [29, 30],
+            "pos":[278.8, -92.3, 322, 61.37, 88.19, 87.57, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task0'": {
+            "name": "pick_from_analysis",
+            "pos":[280.2, -91.6, 322, 61.37, 88.19, 87.57, 2,5]
+        },
+        "task1": {
+            "name": "lift",
+            "pos":[278.8, -92.3, 400, 61.37, 88.19, 87.57, 2, 5]
+        },
+        "task2": {
+            "name": "moving",
+            "pos":[39.50, -290.72, 399.96, 59.73, 88.03, 21.77, 1]
+        },
+        "task3": {
+            "name": "moving",
+            "pos":[15, -335, 180, 98.84, 85.32, 9.82, 2]
+        },
+        "task4": {
+            "name": "place",
+            "pos": [15, -335, 99, 98.84, 85.32, 9.82, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task5": {
+            "name": "move to next position 1",
+            "pos": [15, -335, 200, 98.84, 85.32, 9.82, 2]
+        },
+        "task6": {
+            "name": "move to next position 2",
+            "pos": [-26, -189.5, 578.6, -3.23, 31.33, -87.97, 1]
+        },
+        "task7": {
+            "name": "move to next position 3",
+            "pos": [22.87, 162.9, 589.5, -3.38, 26.32, 91.95, 1]
+        },
+        "task8": {
+            "name": "move to next position 4",
+            "pos": [95, 315, 100, 169.58, 89.32, -100.31, 2]
+        }
+    },
+    
+    "move_to_deposition_cycle11": {
+        "task0": {
+            "unchuck": [29, 30],
+            "name": "start_moving",
+            "pos": [98, 315, 100, 169.58, 89.32, -100.31, 2]
+        },
+        "task1": {
+            "name": "pick_substrate_from_standby",
+            "unchuck": [29, 30],
+            "pos": [98, 315, 100, 169.58, 89.32, -100.31, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task2": {
+            "name": "lift",
+            "pos": [98, 315, 200, 169.58, 89.32, -100.31, 2]
+        },
+        "task3''": {
+            "name": "move_to_dep_cell",
+            "pos":[157.20, 198.77, 415.03, -30.97,80.02, 32.50,1]
+        },
+        "task3'": {
+            "name": "move_to_dep_cell",
+            "pos":[84.7, 132, 392, -26, 79, 40,1]
+        },
+        "task4": {
+            "name": "move_to_dep_cell",
+            "pos":[223, 48, 392, 29.08, 89.10, 73.77, 2]
+        },
+        "task5": {
+            "name": "place_in_dep",
+            "pos":[223, 48, 322, 29.08, 89.10, 73.77, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task6": {
+            "name": "move_to_electrode_tip",
+            "pos":[223, 48, 368, 29.08, 89.10, 73.77, 2],
+            "chuck": [25, 30, 10]
+        }
+    },
+    "move_to_return_cycle11": {
+        "task0": {
+            "name": "pick_from_analysis",
+            "unchuck": [29, 30],
+            "pos":[278.8, -92.3, 322, 61.37, 88.19, 87.57, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task0'": {
+            "name": "pick_from_analysis",
+            "pos":[280.2, -91.6, 322, 61.37, 88.19, 87.57, 2,5]
+        },
+        "task1": {
+            "name": "lift",
+            "pos":[278.8, -92.3, 400, 61.37, 88.19, 87.57, 2, 5]
+        },
+        "task2": {
+            "name": "moving",
+            "pos":[39.50, -290.72, 399.96, 59.73, 88.03, 21.77, 1]
+        },
+        "task3": {
+            "name": "moving",
+            "pos":[-87.5, -314.7, 180, 98.84, 85.32, 9.82, 2]
+        },
+        "task4": {
+            "name": "place",
+            "pos": [-87.5, -314.7, 99, 98.84, 85.32, 9.82, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task5": {
+            "name": "move to next position 1",
+            "pos":[-87.5, -314.7, 200, 98.84, 85.32, 9.82, 2]
+        },
+        "task6": {
+            "name": "move to next position 2",
+            "pos": [-26, -189.5, 578.6, -3.23, 31.33, -87.97, 1]
+        },
+        "task7": {
+            "name": "move to next position 3",
+            "pos": [22.87, 162.9, 589.5, -3.38, 26.32, 91.95, 1]
+        },
+        "task8": {
+            "name": "move to next position 4",
+            "pos":[70, 315, 100, 169.58, 89.32, -100.31, 2]
+        }
+    },
+
+    
+    "move_to_deposition_cycle12": {
+        "task0": {
+            "unchuck": [29, 30],
+            "name": "start_moving",
+            "pos": [73, 315, 100, 169.58, 89.32, -100.31, 2]
+        },
+        "task1": {
+            "name": "pick_substrate_from_standby",
+            "pos": [73, 315, 100, 169.58, 89.32, -100.31, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task2": {
+            "name": "lift",
+            "pos": [73, 315, 200, 169.58, 89.32, -100.31, 2]
+        },
+        "task3''": {
+            "name": "move_to_dep_cell",
+            "pos":[157.20, 198.77, 415.03, -30.97,80.02, 32.50,1]
+        },
+        "task3'": {
+            "name": "move_to_dep_cell",
+            "pos":[84.7, 132, 392, -26, 79, 40,1]
+        },
+        "task4": {
+            "name": "move_to_dep_cell",
+            "pos":[222.5, 47.5, 392, 29.08, 89.10, 73.77, 2]
+        },
+        "task5": {
+            "name": "place_in_dep",
+            "pos":[222.5, 47.5, 322, 29.08, 89.10, 73.77, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task6": {
+            "name": "move_to_electrode_tip",
+            "pos":[222.5, 47.5, 368, 29.08, 89.10, 73.77, 2],
+            "chuck": [25, 30, 10]
+        }
+    },   
+    "move_to_return_cycle12": {
+        "task0": {
+            "name": "pick_from_analysis",
+            "unchuck": [29, 30],
+            "pos":[278.8, -92.3, 322, 61.37, 88.19, 87.57, 2],
+            "chuck": [25, 30, 10]
+        },
+        "task0'": {
+            "name": "pick_from_analysis",
+            "pos":[280.2, -91.6, 322, 61.37, 88.19, 87.57, 2,5]
+        },
+        "task1": {
+            "name": "lift",
+            "pos":[278.8, -92.3, 400, 61.37, 88.19, 87.57, 2, 5]
+        },
+        "task2": {
+            "name": "moving",
+            "pos":[39.50, -290.72, 399.96, 59.73, 88.03, 21.77, 1]
+        },
+        "task3": {
+            "name": "moving",
+            "pos": [-61.7, -312.5, 180, 98.84, 85.32, 9.82, 2]
+        },
+        "task4": {
+            "name": "place",
+            "pos": [-61.7, -312.5, 99, 98.84, 85.32, 9.82, 2, 5],
+            "unchuck": [29, 30]
+        },
+        "task5": {
+            "name": "move to next position 1",
+            "pos": [-61.7, -312.5, 200, 98.84, 85.32, 9.82, 2]
+        },
+        "task6": {
+            "name": "move to next position 2",
+            "pos": [-26, -189.5, 578.6, -3.23, 31.33, -87.97, 1]
+        },
+        "task7": {
+            "name": "move to next position 3",
+            "pos": [22.87, 162.9, 589.5, -3.38, 26.32, 91.95, 1]
+        },
+        "task8": {
+            "name": "move to next position 4",
+            "pos": [98, 275, 100, 169.58, 89.32, -100.31, 2]
+        }
+    }
+
+}
