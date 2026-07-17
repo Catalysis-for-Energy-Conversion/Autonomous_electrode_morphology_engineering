@@ -47,7 +47,7 @@ The complete workflow requires a Windows computer connected to the experimental 
 
 Python dependencies include `numpy`, `pandas`, `matplotlib`, `scipy`, `PyYAML`, `pyserial`, `comtypes`, and `nimsos`. The optional `galvanostat` package can be used to read `.mpr` files directly; otherwise, EC-Lab-exported `.mpt` or `.txt` files are read.
 
-The vendor-supplied `pybcapclient` package is not included in this repository and must be installed separately or added to the Python path.
+The vendor-supplied pybcapclient package used for COBOTTA control is included in this repository.
 
 ## Configuration
 
