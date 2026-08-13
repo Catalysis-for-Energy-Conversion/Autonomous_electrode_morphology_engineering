@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/30657267/README.md)
-# Autonomous electrode morphology engineering via electrodeposition for high current density water electrolysis <img width="442" height="74" alt="image" src="https://github.com/user-attachments/assets/be052fb1-725a-4351-9188-17b02c390cdf" />
+# Autonomous electrode morphology engineering via electrodeposition for high current density water electrolysis
 
 This repository contains selected scripts and supporting files associated with the autonomous electrodeposition study described in the accompanying *Digital Discovery* manuscript. The released materials document the electrodeposition candidate space, NIMO settings, EC-Lab method templates, and electrochemical data-analysis procedures used in the study.
 
