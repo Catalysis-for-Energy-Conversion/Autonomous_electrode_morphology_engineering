@@ -35,12 +35,12 @@ objectives = [
 num_objectives = len(objectives)
 
 # --- その他の設定 ---
-initial_method = "RE"   # 初期探索方法（Random Exploration = ランダム探索）
-main_method = "PHYSBO"  # 最適化方法 (BLOX or PHYSBO)
-proposals_num = 1       # 1サイクルあたりに提案される実験条件の数
-cycles_num = 12        # 総サイクル数
-start_cycle = 1         # 開始サイクル（デフォルト: 1、途中から開始したい場合は変更）
-                        # 例: start_cycle = 3 → cycle 3, 4, 5, 6, 7, 8 を実行
+initial_method = "RE"   # Initial exploration method（Random Exploration）
+main_method = "BLOX"    # Exploration method (After 42 experiments, it was changed to "PHYSBO")
+proposals_num = 1       # Number of experiments proposed in 1 cycle
+cycles_num = 12         # Number of experiments performed in 1 operation
+start_cycle = 1         # Start cycle number
+                        # Example: start_cycle = 3 → cycle 3, 4, 5,... are performed
 
 # --- 初期ランダム探索の設定 ---
 random_exploration_threshold = 4  # この回数まではランダム探索（RE）を使用
