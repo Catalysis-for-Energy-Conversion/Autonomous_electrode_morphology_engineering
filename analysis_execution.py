@@ -28,14 +28,14 @@ warnings.filterwarnings('ignore')
 
 # === グローバル設定 ===
 ELECTRODE_AREA_CM2 = 1.0  # 電極面積 [cm²]
-RHE_CALIBRATION_V = 0.702  # RHE校正電位 [V] pH9.2 B+P = 0.71, pH12.3 P = 0.85
+RHE_CALIBRATION_V = 0.71  # RHE校正電位 [V]
 
 # === 設定: どちらのCVをNIMOに返すか ===
 USE_CV_BEFORE_ACTIVATION = False # True: 活性評価前, False: 活性評価後
 
 # CV解析設定
-CV_POTENTIAL_WINDOW_CENTER_BEFORE = -0.283  # 電位窓の中心 [V vs Ref] - BEFORE activation
-CV_POTENTIAL_WINDOW_CENTER_AFTER = -0.283   # 電位窓の中心 [V vs Ref] - AFTER activation (Cu)-0.29V vs. Ag/AgCl, -0.283V vs. Hg/HgO
+CV_POTENTIAL_WINDOW_CENTER_BEFORE = -0.29  # 電位窓の中心 [V vs Ref] - BEFORE activation
+CV_POTENTIAL_WINDOW_CENTER_AFTER = -0.29   # 電位窓の中心 [V vs Ref] - AFTER activation (Cu)-0.29V vs. Ag/AgCl, -0.283V vs. Hg/HgO
 CV_POTENTIAL_WINDOW_HALFWIDTH = 0.003  # 電位窓の半幅 [V]
 CV_SCAN_RATES_MV_S = [20, 40, 60, 80, 100]  # Cdl計算用のスキャン速度 [mV/s]
 # CV_SCAN_RATES_MV_S = [50, 100, 150, 200, 300] Ni用
@@ -1554,7 +1554,7 @@ def analyze_single_experiment(cycle_number, run_id, exp_output_dir_str="EXPOutpu
     print(f"    Cdl (from {cv_source}):   {cdl_for_nimo:.2f} mF/cm²" if cdl_for_nimo else "    Cdl:                      N/A")
     if cdl_stats_for_nimo:
         print(f"    Cdl R² quality:           {cdl_stats_for_nimo.get('r_squared', 0):.4f}")
-    print(f"    Overpotential @ -800mA:   {overpotential:.4f} V vs. RHE" if overpotential else "    Overpotential:            N/A")
+    print(f"    Overpotential @ -600mA:   {overpotential:.4f} V vs. RHE" if overpotential else "    Overpotential:            N/A")
     print(f"    Analysis status:          {'SUCCESS ✓' if success else 'FAILED ✗'}")
     if success and not (cv_success_for_nimo and cp_success):
         print(f"    (Partial: CP={'✓' if cp_success else '✗'}, CV={'✓' if cv_success_for_nimo else '✗'})")
