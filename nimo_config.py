@@ -6,9 +6,9 @@ import numpy as np # 数値リスト作成のためにnumpyをインポート
 params_space = {
     "Cu_concentration": {
         "type": "discrete",
-        # 0.01から0.09まで0.01刻み + 0.1から1.0まで0.1刻み（合計19個）
+        # 0.02から0.09まで0.01刻み + 0.1から1.0まで0.1刻み（合計18個）
         "values": (
-            [round(float(x), 2) for x in np.arange(0.01, 0.09 + 0.001, 0.01)] + 
+            [round(float(x), 2) for x in np.arange(0.02, 0.09 + 0.001, 0.01)] + 
             [round(float(x), 1) for x in np.arange(0.1, 1.0 + 0.01, 0.1)]
         ),
         "unit": "M"
@@ -30,7 +30,7 @@ params_space = {
 # --- 最適化の目的 (Objective) ---
 objectives = [
     "Overpotential_V", # 過電圧 η (単位 V)
-    #"Cdl_mF"           # 電気二重層容量 Cdl (単位 mF)
+    "Cdl_mF"           # 電気二重層容量 Cdl (単位 mF)
 ]
 num_objectives = len(objectives)
 
